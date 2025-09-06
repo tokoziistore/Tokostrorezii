@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linktree Hosting Style</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      background: #f7f9fc;
+      color: #2c3e50;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    body.loaded {
+      animation: fadeIn 1.2s ease-in-out forwards;
+    }
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+
+    .profile { margin-top: 40px; }
+
+    .profile img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 3px solid #2c3e50;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* Nama lebih formal dengan typing */
+    .name {
+      font-size: 26px;
+      font-weight: 600;
+      margin-top: 15px;
+      color: #2c3e50;
+      display: inline-block;
+      border-right: 2px solid #2c3e50;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation: typing 2.5s steps(20, end) forwards, blinkCursor 0.8s infinite;
+    }
+    @keyframes typing { from { width: 0; } to { width: 100%; } }
+    @keyframes blinkCursor {
+      0%,100% { border-color: transparent; }
+      50% { border-color: #2c3e50; }
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #7f8c8d;
+      margin-bottom: 25px;
+      animation: fadeInUp 1.5s ease-in-out;
+    }
+
+    .link {
+      display: block;
+      margin: 10px auto;
+      padding: 12px;
+      width: 85%;
+      max-width: 340px;
+      background: #ffffff;
+      color: #2c3e50;
+      text-decoration: none;
+      border: 1px solid #dcdcdc;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: 0.3s;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .link:hover {
+      background: #2c3e50;
+      color: #ffffff;
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    }
+
+    h3 {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #34495e;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    footer {
+      margin: 30px 0;
+      font-size: 12px;
+      color: #95a5a6;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade.show { opacity: 1; transform: translateY(0); }
+    .fade.hide { opacity: 0.2; transform: translateY(10px); }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile fade">
+    <img src="zii.jpg" alt="Foto Profil">
+    <div class="name">ZII OFFICIAL</div>
+    <div class="desc">Menjual Seputar Hosting Dan Bot Whatsapp</div>
+  </div>
+
+  <!-- Link Sosial Media -->
+  <a class="link fade" href="https://wa.me/6285833118537" target="_blank">WhatsApp 1</a>
+  <a class="link fade" href="https://wa.me/6285834449406" target="_blank">WhatsApp 2</a>
+  <a class="link fade" href="https://chat.whatsapp.com/Bju0cGXPwPi98tqlfQ78hH?mode=ems_copy_c" target="_blank">Grup 1 (bebas promosi)</a>
+  <a class="link fade" href="https://chat.whatsapp.com/JMxCiCZRK3N5SBY4HqxjlL?mode=ems_copy_c" target="_blank">Grup 2 (bebas promosi)</a>
+  <a class="link fade" href="https://t.me/ziistr" target="_blank">Telegram</a>
+  <a class="link fade" href="https://instagram.com/@bayuahmad_27" target="_blank">Instagram</a>
+  <a class="link fade" href="https://youtube.com/@bayuahmad_27" target="_blank">YouTube</a>
+  <a class="link fade" href="mailto:bayuahmad01012008@example.com" target="_blank">Email</a>
+
+  <!-- Link Download SC -->
+  <h3 class="fade">Download SC</h3>
+  <a class="link fade" href="https://www.mediafire.com/file/8gzpqbb3mdf5ofp/SC_PUSH_ZII_STORE%25F0%259F%2591%25BB.zip/file" target="_blank">SC PUSHKONTAK</a>
+  <a class="link fade" href="https://www.mediafire.com/file/30apivktztnzwad/JAGAGBZII.7z/file" target="_blank">SC JAGA GB (WORK)</a>
+  <a class="link fade" href="https://www.mediafire.com/file/nsvlt7v484shksl/CPANEL_ZII_VIA_TELE_%25F0%259F%25A4%2596.zip/file" target="_blank">SC CPANEL TELE</a>
+  <a class="link fade" href="https://www.mediafire.com/file/vimh4s1wxh3s2o8/egg-skyzopedia.json/file" target="_blank">egg panel</a>
+
+  <footer class="fade">
+    © 2025 Kepemilikan Website - ziiofficial
+  </footer>
+
+  <script>
+    window.addEventListener("load", () => {
+      document.body.classList.add("loaded");
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add("show");
+            entry.target.classList.remove("hide");
+          }, index * 120);
+        } else {
+          entry.target.classList.remove("show");
+          entry.target.classList.add("hide");
+        }
+      });
+    }, {threshold: 0.2});
+
+    document.querySelectorAll(".fade").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
